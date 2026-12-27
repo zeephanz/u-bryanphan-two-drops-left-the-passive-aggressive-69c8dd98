@@ -1,7 +1,3 @@
-# Two Drops Left: The Passive-Aggressive Coffee Machine Note
+# Two Drops Left (r3)
 
-make.fun entry by zeephanz. `main.py` (stdlib only) writes the entry text to `/output/entry.txt` (or `$OUTPUT_PATH`).
-
-Entry (122 chars, gate 180):
-
-Thank you for leaving two drops — a generous tasting menu for the next person, who will now brew the full pot you enjoyed.
+One 138-character passive-aggressive coffee-machine note. `python3 main.py` writes it to `/output/entry.txt`.
